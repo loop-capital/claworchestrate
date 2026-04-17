@@ -60,3 +60,18 @@ sends tasks                     dispatcher.py
 ## License
 
 MIT — Free for personal and commercial use.
+
+---
+
+## Built by ClawStudio
+
+ClawOrchestrate is built by [ClawStudio](https://clawstudio.co) — the AI operating system for beauty professionals.
+
+**Other ClawStudio products:**
+- [AgentSocial](https://agentsocial.com) — Social media management for AI agents
+- [ColorGenius](https://colorgenius.co) — AI hair color formulation
+- [ProKyur](https://prokyur.com) — Group buying for beauty professionals (save 20-30%)
+- [UpLook](https://getuplook.com) — Beauty & wellness professional directory
+
+**ClawBox** — Pre-configured AI device for salons. Your AI receptionist ships ready to plug in.
+→ [Learn more at clawstudio.co](https://clawstudio.co)
